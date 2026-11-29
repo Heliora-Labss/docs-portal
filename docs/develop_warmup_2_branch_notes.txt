@@ -1,0 +1,2 @@
+// develop-warmup-2 — branch-only sketch (HEL-281).
+// Full implementation pending review; see the tracking ticket.
